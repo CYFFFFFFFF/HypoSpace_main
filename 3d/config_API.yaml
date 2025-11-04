@@ -1,0 +1,17 @@
+llm:
+  type: openrouter
+  models:
+    openrouter: "qwen/qwen2.5-vl-32b-instruct:free"
+    openai: Null
+    anthropic: Null
+  api_keys:
+    openrouter: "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"
+    openai: ""
+    anthropic: ""
+  temperature: 0.7
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+
